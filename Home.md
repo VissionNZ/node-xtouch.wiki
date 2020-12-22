@@ -1,4 +1,6 @@
 Welcome to the node-xtouch wiki!
+# MENU
+[API](https://github.com/VissionNZ/node-xtouch/wiki/API)
 
 # Ideas
 ## Color coding LCD screens
