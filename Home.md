@@ -1,5 +1,5 @@
 Welcome to the node-xtouch wiki!
-# MENU
+# Menu
 [API](https://github.com/VissionNZ/node-xtouch/wiki/API)
 
 # Ideas
